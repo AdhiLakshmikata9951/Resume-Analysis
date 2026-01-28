@@ -1,0 +1,8 @@
+flask
+pillow
+google-generativeai
+google-genai
+python-dotenv
+pypdf2
+gunicorn
+
